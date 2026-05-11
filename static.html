@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<!-- Main HTML Document for Nammatha Restaurant Website -->
+<html lang="en">
+
+<head>
+    <!-- Character encoding and viewport settings for responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nammatha Restaurant</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="img/logo.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- HEADER SECTION: Navigation bar with restaurant name and menu links -->
+    <header>
+        <div class="navbar">
+            <div class="logo"><a href="#">Namma restaurant</a></div>
+
+            <ul class="links">
+                <li><a href="#home">home</a></li>
+                <li><a href="#menu">menu</a></li>
+                <li><a href="#table">book now</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+
+            <a href="#table" class="action_btn">get started</a>
+
+            <div class="toggle_btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+        <div class="dropdown_menu">
+            <li><a href="#home">home</a></li>
+            <li><a href="#menu">menu</a></li>
+            <li><a href="#table">book now</a></li>
+            <li><a href="#contact">contact</a></li>
+            <li><a href="#table" class="action_btn">get started</a></li>
+        </div>
+    </header>
+
+    <!-- HOME SECTION: Main landing page with hero banner, about, and featured dishes -->
+    <section id="home">
+        <!-- Hero banner with background image and welcome message -->
+        <div class="home-hero">
+            <div>
+                <h2>Welcome to Our Restaurant</h2>
+                <p>Experience Authentic Taste</p>
+                <button class="btn1" onclick="window.location.href='#menu'">ORDER NOW</button>
+                <button class="btn2" onclick="window.location.href='#table'">BOOK A TABLE</button>
+            </div>
+        </div>
+
+        <!-- Restaurant story section -->
+        <div class="home-about">
+            <h2>Our Story</h2>
+            <p>
+                At Nammatha Restaurant, we bring passion and flavor together. Our chefs use fresh, high-quality
+                ingredients to create <br>dishes that are both authentic and innovative. We believe great food brings
+                people together, and we are proud to serve meals that create lasting memories.
+            </p>
+        </div>
+
+        <!-- Specialties preview section -->
+        <div class="mini-menu">
+            <h2>Our Specialties</h2>
+            <p>Explore some of our most popular dishes and enjoy the authentic flavors of our cuisine.</p>
+        </div>
+
+        <!-- Featured dish cards container -->
+        <div class="mid-sec">
+            <div class="card">
+                <img src="assets/biriyani.jpg" alt="Signature Biriyani">
+                <h3> Signature Biriyani</h3>
+                <p>Our signature biriyani is a fragrant blend of basmati rice.</p>
+            </div>
+
+            <div class="card">
+                <img src="assets/chickenGrill.jpg" alt="Grilled Special Platters">
+                <h3>Grilled Special Platters</h3>
+                <p>Our grilled platters feature premium cuts of meat.</p>
+            </div>
+
+            <div class="card">
+                <img src="assets/southindian.jpg" alt="Authentic South Indian Dishes">
+                <h3>Authentic South Indian Dishes</h3>
+                <p>Experience the rich flavors of South India with our authentic dishes.</p>
+            </div>
+
+            <div class="card">
+                <img src="assets/fruit juice desert.jpg" alt="fruit juice desert">
+                <h3>Fresh Juices Desert</h3>
+                <p>Refresh yourself with our selection of fresh juices and indulge in our delicious desserts.</p>
+            </div>
+        </div>
+
+        <div class="menu-btn">
+            <button class="button" onclick="window.location.href='#menu'"> View Full Menu</button>
+        </div>
+    </section>
+
+    <!-- TABLE BOOKING SECTION: Reservation form and booking information -->
+    <section id="table">
+        <!-- Section heading and description -->
+        <div class="table-head">
+            <h1>BOOK YOUR TABLE NOW !!</h1>
+
+            <P>Reserve your table at Nammatha Restaurant and enjoy a delightful dining experience with your family and
+                friends. Whether it's a casual meal, romantic dinner, or special celebration, we.re here to make it
+                memorable.</P>
+        </div>
+
+        <!-- Reservation form container -->
+        <div class="form">
+            <!-- Table booking form with input fields -->
+            <form id="form1" onsubmit="validateForm1()">
+                <label>Full Name:</label>
+                <input type="text" id="name" name="name">
+
+                <label>Phone Number:</label>
+                <input type="number" id="phoneNumber" name="number" pattern="[0-9]{10}">
+
+                <label>Email Address:</label>
+                <input type="email" id="email" name="email">
+
+                <label>Date:</label>
+                <input type="date" id="data" name="data">
+
+                <label>Time:</label>
+                <input type="time" id="time" name="time">
+
+                <label>Special Requests:</label>
+                <textarea id="request" name="request" rows="4" cols="50"></textarea>
+
+                <button class="btn" type="submit">Book Now</button>
+            </form>
+        </div>
+
+        <p class="note">* After Submitting your reservation, our team will contact you to confirm your booking.
+            Please ensure your phone number is correct.</p>
+
+        <!-- Benefits of reserving with us section -->
+        <div class="WRWU">
+            <h2>Why Reserve With Us?</h2>
+            <ul>
+                <li>Guaranteed table availability</li>
+                <li>No Waiting Time</li>
+                <li>Perfect Ambiance for Every Occasion</li>
+                <li>Professional and Friendly Service</li>
+                <li>Comfortable Seating and Dining Experience</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- MENU SECTION: Full restaurant menu with all available dishes -->
+    <section id="menu">
+        <!-- Menu section heading -->
+        <div class="menu-head">
+            <h2>Our Menu</h2>
+            <p>Experience Authentic Taste</p>
+        </div>
+
+        <!-- Menu items grid container -->
+        <div class="menu">
+            <!-- Menu Item 1: Chicken Biriyani -->
+            <div class="menu-card">
+                <img src="assets/biriyani.jpg">
+                <h3>Chicken Biriyani</h3>
+                <p>Delicious spicy chicken biryani</p>
+            </div>
+
+            <!-- Menu Item 2: Paneer Butter Masala -->
+            <div class="menu-card">
+                <img src="assets/PannerButterMasala.jpg">
+                <h3>Paneer Butter Masala</h3>
+                <p>Creamy paneer curry</p>
+            </div>
+
+            <!-- Menu Item 3: Masala Dosa-->
+            <div class="menu-card">
+                <img src="assets/dosa.jpg">
+                <h3>Masala Dosa</h3>
+                <p>South Indian crispy dosa</p>
+            </div>
+
+            <!-- Menu Item 4: Fresh Juice -->
+            <div class="menu-card">
+                <img src="assets/fresh-juice.jpg">
+                <h3>Fresh Juice</h3>
+                <p>Healthy fruit juice</p>
+            </div>
+
+            <!-- Menu Item 5: Grilled Special Platters -->
+            <div class="menu-card">
+                <img src="assets/chickenGrill.jpg">
+                <h3>Grilled Special Platters</h3>
+                <p>Our grilled platters feature premium cuts of meat</p>
+            </div>
+
+            <!-- Menu Item 6: Signature Biriyani -->
+            <div class="menu-card">
+                <img src="assets/signatureBiriyani.jpg">
+                <h3>Signature Biriyani</h3>
+                <p>Our signature biriyani is a fragrant blend of basmati rice</p>
+            </div>
+
+            <!-- Menu Item 7: Fresh Juices and Deserts -->
+            <div class="menu-card">
+                <img src="assets/fruit juice desert.jpg">
+                <h3>Fresh Juices and Deserts</h3>
+                <p>Refresh yourself with our selection of fresh juices and indulge in our delicious desserts.</p>
+            </div>
+
+            <!-- Menu Item 8: Authentic South Indian Meal -->
+            <div class="menu-card">
+                <img src="assets/southindian.jpg">
+                <h3>Authentic South indian Meal</h3>
+                <p>Experience the rich flavors of South India with our authentic dishes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION: Contact form and location information -->
+    <section id="contact">
+        <h1>Contact Now !!</h1>
+        <p>Have questions or need assistance? Reach out to us at info@nammatharestaurant.com or call us at +91
+            9876543210.</p>
+
+        <div class="contact-form">
+            <h2>Our Location</h2>
+            <p>123 Main Street, Coimbatore, tamilnadu</p>
+
+            <iframe style="border-radius: 20px;"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31323.420836328507!2d76.97504699742815!3d11.081474401514813!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba8f7610a5db087%3A0x8d17ed6bb3754436!2sKhalids%20Multi%20Cuisine%20Restaurant%20Saravanampatti!5e0!3m2!1sen!2sin!4v1770644058643!5m2!1sen!2sin"
+                width="400" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION: Copyright and contact information -->
+    <footer>
+        <p>&#128382 Contact Us: +91 9876543210 | &#128205 Location: 123 Main Street, Coimbatore, india</p>
+        <p>&copy 2024 Nammatha Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script>
+        /**
+         * Validate the form 1 elements (name, phone number, and email) and return true if all elements are valid, otherwise return false.
+         * If any element is invalid, show an alert with the appropriate error message.
+         * If all elements are valid, show an alert with the name and a success message.
+         */
+        function validateForm1() {
+            var name = document.getElementById('name').value;
+            var phoneNumber = document.getElementById('phoneNumber').value;
+            var email = document.getElementById('email').value;
+
+            var phonePattern = /^[0-9]{10}$/;
+            var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (name.trim() == "") {
+                alert("Please a Enter Your Name.");
+                return false;
+            }
+
+            if (!phoneNumber.match(phonePattern)) {
+                alert("please enter a valid 10-digit phone number.");
+                return false;
+            }
+
+            if (!email.match(emailPattern)) {
+                alert("please enter a valid email id.");
+                return false;
+            }
+
+            alert(name + " Your Form is SuccessFully Submitted!");
+            return true;
+        }
+    </script>
+
+    <script>
+        function validateForm2() {
+            var name = document.getElementById('name').value;
+            var email = document.getElementById('email').value;
+            var message = document.getElementById('message').value;
+
+            var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (name.trim() == "" || email.trim() == "" || message.trim() == "") {
+                alert("please fill the form buddy !!");
+                return false;
+            }
+
+            if (!email.match(emailPattern)) {
+                alert("what Macha Email Na Enna Kuda Theriyatha Unakku !!");
+                return false;
+            }
+
+            alert("Thank you for Your Feedback Macha !!");
+            return true;
+        }
+    </script>
+
+    <script>
+        const toggleBtn = document.querySelector('.toggle_btn')
+        const toggleBtnIcon = document.querySelector('.toggle_btn i')
+        const dropDownMenu = document.querySelector('.dropdown_menu')
+
+        toggleBtn.onclick = function () {
+            dropDownMenu.classList.toggle('open')
+            const isOpen = dropDownMenu.classList.contains('open')
+
+            toggleBtnIcon.classList = isOpen
+                ? 'fa-solid fa-xmark'
+                : 'fa-solid fa-bars'
+        }
+    </script>
+</body>
+
+</html>
